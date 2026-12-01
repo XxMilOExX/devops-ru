@@ -41,28 +41,6 @@ Nginx	Веб-серверы и reverse proxy
 4. Практические задания.
 5. Вопросы и ответы для собеседований.
 
-Структура репозитория
-
-devops-ru/
-├── README.md
-├── topics/
-│   ├── devops/
-│   ├── linux/
-│   ├── networking/
-│   ├── git/
-│   ├── bash/
-│   ├── python/
-│   ├── docker/
-│   ├── cicd/
-│   ├── kubernetes/
-│   ├── terraform/
-│   ├── ansible/
-│   ├── aws/
-│   └── monitoring/
-└── interview/
-    ├── junior/
-    └── scenarios/
-
 Принцип
 
 Не просто запоминать команды, а понимать, как работают системы, почему возникают ошибки и как их диагностировать.

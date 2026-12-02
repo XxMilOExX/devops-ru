@@ -86,7 +86,7 @@ Roadmap
     </td>
     <td align="center">
       <a href="topics/aws/README.md">
-        <img src="https://cdn.simpleicons.org/amazonaws" width="45"><br>
+        <img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="45"><br>
         <b>AWS</b>
       </a>
     </td>

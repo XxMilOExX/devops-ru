@@ -84,10 +84,11 @@ Roadmap
         <b>Ansible</b>
       </a>
     </td>
-    <td align="center">
-      <a href="topics/aws/README.md">
-        <img src="https://cdn.simpleicons.org/amazonaws/FF9900" width="45"><br>
-        <b>AWS</b>
+    <td align="center"> 
+<a href="topics/aws/README.md">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" width="55"><br>
+  <b>AWS</b>
+</a>
       </a>
     </td>
     <td align="center">

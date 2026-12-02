@@ -15,21 +15,90 @@ DevOps RU
 
 Roadmap
 
-Направление	Что изучаем
-DevOps Fundamentals	Основы DevOps, CI/CD, жизненный цикл ПО
-Linux	Файловая система, процессы, права, systemd
-Networking	TCP/IP, DNS, HTTP/HTTPS, SSH
-Git	Ветки, коммиты, merge, rebase
-Bash	Shell, скрипты, автоматизация
-Python	Основы Python для автоматизации
-Docker	Контейнеры, образы, Docker Compose
-CI/CD	GitHub Actions, GitLab CI
-Kubernetes	Pods, Deployments, Services
-Terraform	Infrastructure as Code
-Ansible	Управление конфигурацией
-AWS	Облачная инфраструктура
-Monitoring	Prometheus, Grafana, логирование
-Nginx	Веб-серверы и reverse proxy
+
+<h2 align="center">Technology Roadmap</h2>
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="topics/linux/README.md">
+        <img src="https://cdn.simpleicons.org/linux" width="45"><br>
+        <b>Linux</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/networking/README.md">
+        <img src="https://cdn.simpleicons.org/wireshark" width="45"><br>
+        <b>Networking</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/git/README.md">
+        <img src="https://cdn.simpleicons.org/git" width="45"><br>
+        <b>Git</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/bash/README.md">
+        <img src="https://cdn.simpleicons.org/gnubash" width="45"><br>
+        <b>Bash</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="topics/python/README.md">
+        <img src="https://cdn.simpleicons.org/python" width="45"><br>
+        <b>Python</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/docker/README.md">
+        <img src="https://cdn.simpleicons.org/docker" width="45"><br>
+        <b>Docker</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/cicd/README.md">
+        <img src="https://cdn.simpleicons.org/githubactions" width="45"><br>
+        <b>CI/CD</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/kubernetes/README.md">
+        <img src="https://cdn.simpleicons.org/kubernetes" width="45"><br>
+        <b>Kubernetes</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="topics/terraform/README.md">
+        <img src="https://cdn.simpleicons.org/terraform" width="45"><br>
+        <b>Terraform</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/ansible/README.md">
+        <img src="https://cdn.simpleicons.org/ansible" width="45"><br>
+        <b>Ansible</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/aws/README.md">
+        <img src="https://cdn.simpleicons.org/amazonaws" width="45"><br>
+        <b>AWS</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="topics/monitoring/README.md">
+        <img src="https://cdn.simpleicons.org/prometheus" width="45"><br>
+        <b>Monitoring</b>
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 Формат обучения
 
